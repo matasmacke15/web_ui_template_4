@@ -1,0 +1,26 @@
+<section class="upload-section glass">
+  <div class="upload-area" id="uploadArea">
+    <div class="upload-icon">📁</div>
+    <div class="upload-text">Drag & drop your PDF file here or click to upload</div>
+    <div class="upload-hint">Only PDF files are supported</div>
+    <input type="file" id="fileInput" accept="application/pdf">
+    <div class="file-error" id="fileError">Please select a valid PDF file.</div>
+  </div>
+</section>
+
+<section class="file-list" id="fileList" style="display: none;">
+  <div class="glass">
+    <div style="padding: 1.5rem;">
+      <h3 style="margin-bottom: 1rem; color: rgba(255,255,255,0.9);">Uploaded Files</h3>
+      <div id="fileItems"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Fullscreen Viewer Overlay -->
+<div class="viewer-overlay hidden" id="viewerOverlay">
+  <button class="btn btn-secondary pill viewer-close" id="overlayClose">Close</button>
+  <div class="viewer-inner glass">
+    <iframe class="pdf-viewer viewer-frame" id="overlayFrame" title="PDF Viewer" frameborder="0"></iframe>
+  </div>
+</div> 

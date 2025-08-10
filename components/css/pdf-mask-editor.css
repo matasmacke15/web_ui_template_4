@@ -1,0 +1,16 @@
+/* Mask Editor Overlay (full screen, consistent with viewer) */
+.mask-editor-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.6); display: none; align-items: center; justify-content: center; z-index: 4000; }
+.mask-editor-overlay.hidden { display: none; }
+.mask-editor-inner { width: min(1400px, 96vw); height: min(92vh, 980px); border-radius: 14px; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+.mask-editor-header { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.25rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.mask-editor-title h3 { margin: 0; }
+.mask-editor-title .muted { color: rgba(255,255,255,0.75); font-size: .9rem; margin-left: .75rem; }
+.mask-editor-controls { display: flex; gap: .5rem; align-items: center; }
+.mask-editor-body { flex: 1; display: flex; flex-direction: column; gap: .75rem; padding: 1rem; }
+.mask-editor-nav { display: flex; align-items: center; gap: .5rem; justify-content: center; }
+.mask-editor-page-input { width: 80px; padding: .5rem .6rem; border-radius: 10px; background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03)); border: 1px solid rgba(255,255,255,0.12); color: #eaf1ff; text-align: center; }
+.mask-editor-canvas-wrap { position: relative; flex: 1; background: rgba(12,16,22,0.6); border-radius: 12px; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.06); overflow: auto; display: flex; align-items: flex-start; justify-content: center; padding: 1rem; }
+#mePdfCanvas, #meDrawCanvas { position: absolute; top: 0; left: 0; border: 1px solid rgba(255,255,255,0.12); }
+#mePdfCanvas { z-index: 1; }
+#meDrawCanvas { z-index: 2; cursor: crosshair; }
+

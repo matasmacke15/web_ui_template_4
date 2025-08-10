@@ -1,0 +1,45 @@
+/* Hero Component Styles */
+:root {
+    --bg-0: #06080c;
+    --bg-1: #0b111a;
+    --bg-2: #0f1725;
+    --surface: rgba(255, 255, 255, 0.08);
+    --surface-2: rgba(255, 255, 255, 0.04);
+    --border: rgba(255, 255, 255, 0.16);
+    --text: #eaf1ff;
+    --muted: #9aa6c6;
+    --primary: #22c55e;
+    --primary-2: #16a34a;
+    --cyan: #22d3ee;
+}
+
+.hero { position: relative; padding: clamp(3rem, 8vw, 6rem) 0 2rem; overflow: clip; }
+.hero-bg { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.hero-bg::before { content: ""; position: absolute; inset: 0; background:
+    radial-gradient(60% 60% at 35% 45%, rgba(34,197,94,0.18), transparent 60%),
+    radial-gradient(50% 50% at 75% 25%, rgba(34,211,238,0.16), transparent 60%);
+    filter: blur(18px); }
+
+.hero-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+@media (max-width: 1024px) { .hero-inner { grid-template-columns: 1fr; } .hero-visual { order: 2; } .hero-content { order: 1; text-align: center; } .hero-ctas { justify-content: center; } }
+
+/* Orbit visual */
+.hero-visual { position: relative; min-height: 360px; }
+.orbit { position: relative; width: min(560px, 90vw); aspect-ratio: 1/1; margin: 0 auto; filter: drop-shadow(0 10px 40px rgba(0,0,0,0.6)); }
+.ring { position: absolute; inset: 12%; border-radius: 50%; border: 2px solid rgba(255,255,255,0.08); }
+.ring-outer { inset: 0; border-color: rgba(255,255,255,0.05); }
+.ring-middle { inset: 12%; border-color: rgba(34,197,94,0.28); box-shadow: 0 0 40px rgba(34,197,94,0.35) inset, 0 0 80px rgba(34,197,94,0.28); }
+.ring-inner { inset: 24%; border-color: rgba(255,255,255,0.1); }
+.pulse { position: absolute; inset: 24%; border-radius: 50%; box-shadow: 0 0 50px rgba(34,197,94,0.55), 0 0 140px rgba(34,197,94,0.4); animation: pulse 3s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { opacity: 0.5; filter: blur(9px); } 50% { opacity: 0.95; filter: blur(13px); } }
+
+/* Content */
+.hero-kicker { letter-spacing: 0.6em; color: #8a93a6; font-size: 0.75rem; margin-bottom: 0.75rem; }
+.hero-badges { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem; }
+.badge { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.25rem 0.75rem; border-radius: 999px; background: linear-gradient(180deg, var(--surface), var(--surface-2)); border: 1px solid var(--border); color: var(--text); font-size: 0.7rem; backdrop-filter: saturate(140%) blur(8px); box-shadow: inset 0 -1px 0 rgba(255,255,255,0.08); }
+.badge-glow { background: linear-gradient(180deg, rgba(34,197,94,0.22), rgba(34,197,94,0.12)); box-shadow: 0 0 18px rgba(34,197,94,0.35), inset 0 0 12px rgba(34,197,94,0.25); }
+
+.hero-title { line-height: 1.05; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(2.75rem, 6vw, 4.25rem); margin-bottom: 0.75rem; background: linear-gradient(180deg, #fff, #c8d3f9 60%, #97a6d7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero-title .thin { font-weight: 300; }
+.hero-subtitle { color: var(--muted); max-width: 58ch; }
+.hero-ctas { display: flex; gap: 0.75rem; margin-top: 1.5rem; } 

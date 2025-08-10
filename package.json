@@ -1,0 +1,9 @@
+{
+  "name": "web_ui_template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static frontend served by FastAPI (see server.py). Node toolchain not used.",
+  "scripts": {
+    "noop": "echo 'Use FastAPI: uvicorn server:app --port 3000'"
+  }
+}

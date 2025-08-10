@@ -1,0 +1,55 @@
+<div class="fade-in project-detail">
+    <div class="back-nav">
+        <a href="/" data-route="/">← Back to Home</a>
+    </div>
+    
+    <div class="project-header">
+        <div class="project-icon">{{PROJECT_IMAGE}}</div>
+        <h1>{{PROJECT_TITLE}}</h1>
+        <p class="lead">{{PROJECT_DESCRIPTION}}</p>
+        <div class="project-meta">
+            <span class="project-category">{{PROJECT_CATEGORY}}</span>
+            <span class="project-status status-{{PROJECT_STATUS_CLASS}}">{{PROJECT_STATUS}}</span>
+        </div>
+        <div class="project-tech">
+            {{PROJECT_TECHNOLOGIES}}
+        </div>
+    </div>
+
+    <div class="project-sections">
+        <div class="card">
+            <h2>Project Overview</h2>
+            <p>{{PROJECT_OVERVIEW}}</p>
+        </div>
+
+        <div class="card">
+            <h2>Key Features</h2>
+            <ul style="list-style-type: disc; padding-left: 2rem;">
+                {{PROJECT_FEATURES}}
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Technical Challenges</h2>
+            <p><strong>Challenge:</strong> {{PROJECT_CHALLENGES}}</p>
+            <p><strong>Solution:</strong> {{PROJECT_SOLUTION}}</p>
+        </div>
+
+        <div class="card">
+            <h2>Technologies Used</h2>
+            <div class="project-tech">
+                {{PROJECT_TECHNOLOGIES}}
+            </div>
+            <p style="margin-top: 1rem;">This project leveraged modern technologies to deliver a robust and scalable solution.</p>
+        </div>
+
+        <div class="card text-center">
+            <h2>Interested in Similar Work?</h2>
+            <p>We'd love to discuss your project requirements and see how we can help bring your ideas to life.</p>
+            <div style="margin-top: 1.5rem;">
+                <a href="/transactions" data-route="/transactions" class="btn">View Our Services</a>
+                <a href="/transactions" data-route="/transactions" class="btn btn-secondary" style="margin-left: 1rem;">Learn More About Us</a>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,56 @@
+<!-- Data Extraction Tab Content -->
+<div class="tab-content" id="extraction">
+  <div class="container">
+    <!-- Title Section -->
+    <section class="title-section text-center">
+      <h1 class="main-title"><span class="neon-first-word">Data</span> Extraction</h1>
+      <p class="subtitle">Upload and process your documents</p>
+    </section>
+
+    <!-- File Upload Section (component mount) -->
+    <div id="uploadComponent"></div>
+
+    <!-- Extraction Controls -->
+    <section class="extraction-section" style="display:flex; justify-content:center; gap:0.75rem; align-items:center;">
+      <div id="validateToggleWrap" style="display:flex; align-items:center; gap:0.5rem; margin-right:0.5rem;">
+        <label for="validateToggle" class="muted" style="opacity:0.85;">Validate</label>
+        <div class="toggle">
+          <input type="checkbox" id="validateToggle" disabled />
+          <span class="knob"></span>
+        </div>
+      </div>
+      <button class="btn btn-primary pill" id="extractBtn" disabled>Begin Extraction</button>
+      <button class="btn btn-outline pill" id="deleteBtn" disabled>Delete Uploaded</button>
+    </section>
+
+    <!-- Extracted Files (populated during logs) -->
+    <section class="file-list" id="extractedFiles" style="display:none;">
+      <div class="glass">
+        <div style="padding: 1.5rem;">
+          <h3 style="margin-bottom: 1rem; color: rgba(255,255,255,0.9);">Extracted Files</h3>
+          <div id="extractedItems"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Log -->
+    <section class="process-log" id="processLog" style="display: none;">
+      <div class="glass">
+        <div style="padding: 1.5rem;">
+          <h3 class="log-title">Processing Log</h3>
+          <div id="logItems"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results-section" id="resultsSection">
+      <div class="glass">
+        <div style="padding: 1.5rem;">
+          <h3 class="results-title">Extraction Results</h3>
+          <div class="results-grid" id="resultsGrid"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div> 

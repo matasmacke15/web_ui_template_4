@@ -1,0 +1,21 @@
+{
+  "name": "Audit Checklist",
+  "id": "tpl-audit-check",
+  "document_name": "Audit_Checklist.pdf",
+  "document_subheading": "Internal controls and compliance checklist",
+  "schema": [
+    { "field_name": "audit_period", "data_type": "short string", "description": "Audit period (e.g., FY2025)", "context": "meta", "value": "" },
+    { "field_name": "lead_auditor", "data_type": "short string", "description": "Lead auditor name", "context": "team", "value": "" },
+    { "field_name": "controls_table", "data_type": "table", "description": "Controls to review", "context": "controls", "columns": ["Control", "Owner", "Evidence", "Status"], "value": "" },
+    { "field_name": "findings", "data_type": "multi-line string", "description": "Significant findings", "context": "report", "value": "" },
+    { "field_name": "status", "data_type": "option-box", "description": "Overall status", "context": "report", "options": ["pending", "in-progress", "completed"], "value": "" },
+    { "field_name": "issues_count", "data_type": "number", "description": "Number of open issues", "context": "report", "value": "" },
+    { "field_name": "management_signoff", "data_type": "signature", "description": "Management sign-off", "context": "signoff", "value": "" },
+    { "field_name": "auditor_signoff", "data_type": "signature", "description": "Auditor sign-off", "context": "signoff", "value": "" },
+    { "field_name": "include_follow_up", "data_type": "checkbox", "description": "Follow-up required", "context": "plan", "options": ["required"], "value": "" },
+    { "field_name": "follow_up_date", "data_type": "date", "description": "Target follow-up date", "context": "plan", "value": "" },
+    { "field_name": "notes", "data_type": "multi-line string", "description": "Notes", "context": "footer", "value": "" }
+  ]
+}
+
+

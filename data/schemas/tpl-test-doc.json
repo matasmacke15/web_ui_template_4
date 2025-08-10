@@ -1,0 +1,131 @@
+{
+  "name": "",
+  "id": "tpl-test-doc",
+  "document_name": "Mackevicius 201645477 updated with new ukri rate.pdf",
+  "document_subheading": "",
+  "schema": [
+    {
+      "field_name": "Prepared By",
+      "data_type": "option-box",
+      "description": "Auto-generated field for Prepared By",
+      "context": "",
+      "value": "",
+      "options": [
+        "No",
+        "Medium",
+        "N/A",
+        "Low"
+      ],
+      "columns": null
+    },
+    {
+      "field_name": "Period",
+      "data_type": "short string",
+      "description": "Auto-generated field for Period",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Report ID",
+      "data_type": "checkbox",
+      "description": "Auto-generated field for Report ID",
+      "context": "",
+      "value": "",
+      "options": [
+        "A",
+        "Yes",
+        "A"
+      ],
+      "columns": null
+    },
+    {
+      "field_name": "Reviewer",
+      "data_type": "table",
+      "description": "Auto-generated field for Reviewer",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": [
+        "Item",
+        "Qty",
+        "Unit Price",
+        "Total"
+      ]
+    },
+    {
+      "field_name": "Prepared By 2",
+      "data_type": "option-box",
+      "description": "Auto-generated field for Prepared By 2",
+      "context": "",
+      "value": "",
+      "options": [
+        "Low",
+        "No",
+        "A",
+        "No"
+      ],
+      "columns": null
+    },
+    {
+      "field_name": "Currency",
+      "data_type": "long string",
+      "description": "Auto-generated field for Currency",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Department",
+      "data_type": "table",
+      "description": "Auto-generated field for Department",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": [
+        "Item",
+        "Qty",
+        "Unit Price"
+      ]
+    },
+    {
+      "field_name": "Currency 2",
+      "data_type": "checkbox",
+      "description": "Auto-generated field for Currency 2",
+      "context": "",
+      "value": "",
+      "options": [
+        "High",
+        "Medium"
+      ],
+      "columns": null
+    },
+    {
+      "field_name": "Vendor",
+      "data_type": "table",
+      "description": "Auto-generated field for Vendor",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": [
+        "Item",
+        "Qty",
+        "Unit Price"
+      ]
+    },
+    {
+      "field_name": "Status",
+      "data_type": "option-box",
+      "description": "Auto-generated field for Status",
+      "context": "",
+      "value": "",
+      "options": [
+        "No",
+        "C"
+      ],
+      "columns": null
+    }
+  ]
+}

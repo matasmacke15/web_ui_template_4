@@ -1,0 +1,57 @@
+<div class="modal-overlay" id="tcModal">
+  <div class="modal-inner glass">
+    <div class="modal-header">
+      <div class="modal-title" id="tcModalTitle">Add Field</div>
+      <span class="modal-close" id="tcModalClose">✕</span>
+    </div>
+    <div class="modal-body">
+      <div class="modal-field">
+        <label for="tcFieldName">Field Name</label>
+        <input type="text" id="tcFieldName" placeholder="e.g., total_revenue" />
+      </div>
+      <div class="modal-field">
+        <label for="tcFieldDesc">Description</label>
+        <input type="text" id="tcFieldDesc" placeholder="Short description" />
+      </div>
+      <div class="modal-field">
+        <label for="tcFieldType">Data Type</label>
+        <select id="tcFieldType">
+          <option value="short string">Short String</option>
+          <option value="multi-line string">Multi-line String</option>
+          <option value="number">Number</option>
+          <option value="date">Date</option>
+          <option value="signature">Signature</option>
+          <option value="checkbox">Checkbox</option>
+          <option value="option-box">Option Box</option>
+          <option value="table">Table</option>
+        </select>
+      </div>
+      <div class="modal-field">
+        <label for="tcFieldContext">Context (optional)</label>
+        <input type="text" id="tcFieldContext" placeholder="e.g., finance" />
+      </div>
+      <div class="modal-field" id="tcOptionsWrap" style="display:none;">
+        <label>Options</label>
+        <div id="tcOptionsList" class="tc-field-extra"></div>
+        <div style="display:flex; gap:.5rem;">
+          <input type="text" id="tcOptionInput" placeholder="Add option" />
+          <button class="btn btn-outline pill" type="button" id="tcAddOption">Add</button>
+        </div>
+      </div>
+      <div class="modal-field" id="tcColumnsWrap" style="display:none;">
+        <label>Columns</label>
+        <div id="tcColumnsList" class="tc-field-extra"></div>
+        <div style="display:flex; gap:.5rem;">
+          <input type="text" id="tcColumnInput" placeholder="Add column" />
+          <button class="btn btn-outline pill" type="button" id="tcAddColumn">Add</button>
+        </div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-outline pill" type="button" id="tcCancel">Cancel</button>
+      <button class="btn btn-primary pill" type="button" id="tcSubmit" disabled>Save</button>
+    </div>
+  </div>
+</div>
+
+

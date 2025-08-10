@@ -1,0 +1,7 @@
+/* Header disabled in favor of single unified navigation bar */
+#header { display: none; }
+
+/* Keep minimal styles for potential future use */
+.header-content { display: none; }
+.logo { display: none; }
+.header-actions { display: none; }

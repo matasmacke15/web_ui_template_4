@@ -1,0 +1,126 @@
+{
+  "name": "KYC Form",
+  "id": "tpl-compliance-kyc",
+  "document_name": "KYC_Form_v2.pdf",
+  "document_subheading": "Know Your Customer information form",
+  "schema": [
+    {
+      "field_name": "first_name",
+      "data_type": "short string",
+      "description": "Given name",
+      "context": "identity",
+      "value": ""
+    },
+    {
+      "field_name": "last_name",
+      "data_type": "short string",
+      "description": "Family name",
+      "context": "identity",
+      "value": ""
+    },
+    {
+      "field_name": "date_of_birth",
+      "data_type": "date",
+      "description": "DOB",
+      "context": "identity",
+      "value": ""
+    },
+    {
+      "field_name": "national_id",
+      "data_type": "short string",
+      "description": "National ID / Passport",
+      "context": "identity",
+      "value": ""
+    },
+    {
+      "field_name": "address",
+      "data_type": "multi-line string",
+      "description": "Residential address",
+      "context": "contact",
+      "value": ""
+    },
+    {
+      "field_name": "email",
+      "data_type": "short string",
+      "description": "Email address",
+      "context": "contact",
+      "value": ""
+    },
+    {
+      "field_name": "phone",
+      "data_type": "short string",
+      "description": "Phone number",
+      "context": "contact",
+      "value": ""
+    },
+    {
+      "field_name": "pep_status",
+      "data_type": "option-box",
+      "description": "Politically exposed person status",
+      "context": "compliance",
+      "options": [
+        "no",
+        "self",
+        "family",
+        "associate"
+      ],
+      "value": ""
+    },
+    {
+      "field_name": "risk_rating",
+      "data_type": "option-box",
+      "description": "Risk rating",
+      "context": "compliance",
+      "options": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "value": ""
+    },
+    {
+      "field_name": "kyc_checklist",
+      "data_type": "table",
+      "description": "KYC checklist items",
+      "context": "compliance",
+      "columns": [
+        "Document",
+        "Provided",
+        "Verified",
+        "Not Verified"
+      ],
+      "value": ""
+    },
+    {
+      "field_name": "declaration",
+      "data_type": "checkbox",
+      "description": "Customer declaration accepted",
+      "context": "consent",
+      "options": [
+        "accepted"
+      ],
+      "value": ""
+    },
+    {
+      "field_name": "applicant_signature",
+      "data_type": "signature",
+      "description": "Applicant signature",
+      "context": "signatures",
+      "value": ""
+    },
+    {
+      "field_name": "Title",
+      "data_type": "checkbox",
+      "description": "Customer Title",
+      "context": "",
+      "value": "",
+      "options": [
+        "Mr",
+        "Mrs",
+        "Miss",
+        "Other (please specify)"
+      ],
+      "columns": null
+    }
+  ]
+}

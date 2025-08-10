@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Quarterly Finance Report",
+    "id": "tpl-fin-q1",
+    "document_name": "Finance_Report_Q1.pdf",
+    "document_subheading": "Q1 metrics and performance overview",
+    "mask_available": true
+  },
+  {
+    "name": "Vendor Contract",
+    "id": "tpl-legal-vendor",
+    "document_name": "Vendor_Contract_Template.pdf",
+    "document_subheading": "Standard vendor agreement terms",
+    "mask_available": false
+  },
+  {
+    "name": "KYC Form",
+    "id": "tpl-compliance-kyc",
+    "document_name": "KYC_Form_v2.pdf",
+    "document_subheading": "Know Your Customer information form",
+    "mask_available": true
+  },
+  {
+    "name": "Document",
+    "id": "tpl-test-doc",
+    "document_name": "Mackevicius 201645477 updated with new ukri rate.pdf",
+    "document_subheading": "",
+    "mask_available": false
+  }
+]

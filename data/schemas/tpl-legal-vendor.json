@@ -1,0 +1,118 @@
+{
+  "name": "Vendor Contract",
+  "id": "tpl-legal-vendor",
+  "document_name": "Vendor_Contract_Template.pdf",
+  "document_subheading": "Standard vendor agreement terms",
+  "schema": [
+    {
+      "field_name": "Report ID",
+      "data_type": "table",
+      "description": "Auto-generated field for Report ID",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": [
+        "Item",
+        "Qty",
+        "Unit Price"
+      ]
+    },
+    {
+      "field_name": "Due Date",
+      "data_type": "checkbox",
+      "description": "Auto-generated field for Due Date",
+      "context": "",
+      "value": "",
+      "options": [
+        "Medium",
+        "Yes"
+      ],
+      "columns": null
+    },
+    {
+      "field_name": "Total Amount",
+      "data_type": "checkbox",
+      "description": "Auto-generated field for Total Amount",
+      "context": "",
+      "value": "",
+      "options": [
+        "Yes",
+        "Yes"
+      ],
+      "columns": null
+    },
+    {
+      "field_name": "Region",
+      "data_type": "date",
+      "description": "Auto-generated field for Region",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Status",
+      "data_type": "long string",
+      "description": "Auto-generated field for Status",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Department",
+      "data_type": "long string",
+      "description": "Auto-generated field for Department",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Currency",
+      "data_type": "option-box",
+      "description": "Auto-generated field for Currency",
+      "context": "",
+      "value": "",
+      "options": [
+        "Yes",
+        "N/A",
+        "No",
+        "High"
+      ],
+      "columns": null
+    },
+    {
+      "field_name": "Approved",
+      "data_type": "short string",
+      "description": "Auto-generated field for Approved",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Status 2",
+      "data_type": "long string",
+      "description": "Auto-generated field for Status 2",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Report ID 2",
+      "data_type": "option-box",
+      "description": "Auto-generated field for Report ID 2",
+      "context": "",
+      "value": "",
+      "options": [
+        "High",
+        "Low",
+        "Yes",
+        "Yes"
+      ],
+      "columns": null
+    }
+  ]
+}

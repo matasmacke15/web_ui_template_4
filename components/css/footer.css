@@ -1,0 +1,17 @@
+/* Footer Component Styles */
+#footer { background: transparent; color: #c7d2f0; padding: 1.5rem 0; margin-top: auto; border-top: 0; backdrop-filter: none; }
+
+.footer-content { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+
+.footer-grid { display: none; }
+
+.footer-section h3 { display: none; }
+.footer-section p, .footer-section a { display: none; }
+.footer-section a:hover { display: none; }
+
+.footer-links { display: none; }
+.footer-links li { display: none; }
+
+.footer-bottom { text-align: center; color: #7e8aa7; font-size: 0.9rem; border: 0; }
+
+@media (max-width: 768px) { .footer-grid { display: none; } }

@@ -1,0 +1,75 @@
+<section id="template-config">
+  <div class="container">
+    <section class="title-section text-center" style="margin-bottom: 1.5rem;">
+      <h1 class="main-title"><span class="neon-first-word">Template</span> Configuration</h1>
+      <p class="subtitle" id="tplSubhead"></p>
+      <div style="margin-top:1rem;">
+        <a href="/transactions/templates" data-route="/transactions/templates" class="btn btn-outline pill">← Back to Templates</a>
+      </div>
+    </section>
+    
+    <!-- Mask Viewer Overlay (reuse viewer styles) -->
+    <div class="viewer-overlay hidden" id="tcViewerOverlay">
+      <button class="btn btn-secondary pill viewer-close" id="tcOverlayClose">Close</button>
+      <div class="viewer-inner glass">
+        <iframe class="pdf-viewer viewer-frame" id="tcOverlayFrame" title="PDF Viewer" frameborder="0"></iframe>
+      </div>
+    </div>
+
+    <section class="glass tc-section">
+      <div class="tc-section-inner">
+        <div class="tc-section-bar">
+          <h3>Mask</h3>
+          <div class="tc-mask-actions">
+            <button class="btn btn-outline pill" type="button" id="btnCreateMask">Create Mask</button>
+            <button class="btn btn-secondary pill" type="button" id="btnEditMask" style="display:none;">Edit</button>
+            <button class="btn btn-outline pill" type="button" id="btnDeleteMask" style="display:none;">Delete</button>
+          </div>
+        </div>
+        <div class="upload-area" id="tcMaskArea">
+          <div class="upload-icon">📄</div>
+          <div class="upload-text">Drop a PDF here or click to upload</div>
+          <div class="upload-hint">One file at a time</div>
+          <input type="file" id="tcMaskInput" accept="application/pdf" />
+          <div class="file-error" id="tcMaskError"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="glass tc-section" id="tcUploadedMaskSection" style="display:none;">
+      <div class="tc-section-inner">
+        <h3 class="tc-uploaded-title">Uploaded Mask</h3>
+        <div class="file-list">
+          <div class="tc-uploaded-inner">
+            <div id="tcMaskItem" class="file-item">
+              <div class="file-info">
+                <div class="file-icon">📄</div>
+                <div class="file-details">
+                  <h4 class="tc-file-name" id="tcMaskName"></h4>
+                  <p class="tc-file-hint">Stored in data/masks/&lt;template_id&gt;/</p>
+                </div>
+              </div>
+              <button class="view-btn" type="button" id="btnViewMask">View</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="tc-center">
+      <button class="btn btn-primary pill" type="button" id="btnGenerateSchema">Generate Schema</button>
+    </div>
+
+    <section class="glass tc-section">
+      <div class="tc-section-inner">
+        <div class="tc-section-bar">
+          <h3>Data Fields</h3>
+          <button class="btn btn-outline pill" type="button" id="btnAddField">+ Add</button>
+        </div>
+        <div id="dataFields" class="templates-grid tc-fields"></div>
+      </div>
+    </section>
+  </div>
+</section>
+
+

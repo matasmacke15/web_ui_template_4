@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Page Web App</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="components/css/navigation.css">
+    <link rel="stylesheet" href="components/css/footer.css">
+    <link rel="stylesheet" href="components/css/hero.css">
+    <link rel="stylesheet" href="components/css/template-config.css">
+    <link rel="stylesheet" href="components/css/file-upload.css" />
+</head>
+<body>
+    <div id="app">
+        <header id="header"></header>
+        <nav id="navigation"></nav>
+        <main id="main-content"></main>
+        <footer id="footer"></footer>
+    </div>
+
+    <script defer src="js/utils/dom.js"></script>
+    <script defer src="js/utils/validation.js"></script>
+    <script defer src="js/state.js"></script>
+    <script defer src="js/router.js"></script>
+
+    <script defer src="components/js/navigation.js"></script>
+    <script defer src="components/js/footer.js"></script>
+    <script defer src="components/js/hero.js"></script>
+    <script defer src="components/js/file-upload.js"></script>
+    <script defer src="components/js/extraction-logs.js"></script>
+    <script defer src="components/js/template-blobs.js"></script>
+    <script defer src="components/js/api.js"></script>
+
+    <!-- Page scripts -->
+    <script defer src="js/pages/home.js"></script>
+    <script defer src="js/pages/transactions.js"></script>
+    <script defer src="js/pages/transactions/data-extraction.js"></script>
+    <script defer src="js/pages/transactions/templates.js"></script>
+    <script defer src="js/pages/transactions/history.js"></script>
+    <script defer src="js/pages/transactions/template-config.js"></script>
+    <script defer src="js/pages/eforms.js"></script>
+    
+
+    <script defer src="js/app.js"></script>
+</body>
+</html>

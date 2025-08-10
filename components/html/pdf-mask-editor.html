@@ -1,0 +1,30 @@
+<div class="mask-editor-overlay hidden" id="maskEditorOverlay">
+  <div class="mask-editor-inner glass">
+    <div class="mask-editor-header">
+      <div class="mask-editor-title">
+        <h3>Mask Editor</h3>
+        <span id="mePageInfo" class="muted"></span>
+      </div>
+      <div class="mask-editor-controls">
+        <button class="btn btn-secondary pill" type="button" id="meWhiteRect">White</button>
+        <button class="btn btn-secondary pill" type="button" id="meBlackRect">Black</button>
+        <button class="btn btn-outline pill" type="button" id="meUndo">Undo</button>
+        <button class="btn btn-outline pill" type="button" id="meRedo">Redo</button>
+        <button class="btn btn-primary pill" type="button" id="meSave" disabled>Save</button>
+        <button class="btn btn-secondary pill" type="button" id="meClose">Close</button>
+      </div>
+    </div>
+    <div class="mask-editor-body">
+      <div class="mask-editor-nav">
+        <button class="btn btn-outline pill" type="button" id="mePrev">Prev</button>
+        <input id="mePageInput" class="mask-editor-page-input" type="number" min="1" value="1" />
+        <button class="btn btn-outline pill" type="button" id="meNext">Next</button>
+      </div>
+      <div class="mask-editor-canvas-wrap">
+        <canvas id="mePdfCanvas"></canvas>
+        <canvas id="meDrawCanvas"></canvas>
+      </div>
+    </div>
+  </div>
+</div>
+

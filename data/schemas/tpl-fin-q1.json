@@ -1,0 +1,117 @@
+{
+  "name": "Quarterly Finance Report",
+  "id": "tpl-fin-q1",
+  "document_name": "Finance_Report_Q1.pdf",
+  "document_subheading": "Q1 metrics and performance overview",
+  "schema": [
+    {
+      "field_name": "Company Name",
+      "data_type": "long string",
+      "description": "Auto-generated field for Company Name",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Report ID",
+      "data_type": "checkbox",
+      "description": "Auto-generated field for Report ID",
+      "context": "",
+      "value": "",
+      "options": [
+        "Low",
+        "Medium",
+        "N/A",
+        "No"
+      ],
+      "columns": null
+    },
+    {
+      "field_name": "Region",
+      "data_type": "date",
+      "description": "Auto-generated field for Region",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Approved",
+      "data_type": "date",
+      "description": "Auto-generated field for Approved",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Prepared By",
+      "data_type": "long string",
+      "description": "Auto-generated field for Prepared By",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Prepared By",
+      "data_type": "short string",
+      "description": "Auto-generated field for Prepared By 2",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Notes 2",
+      "data_type": "currency",
+      "description": "Auto-generated field for Notes 2",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Reviewer",
+      "data_type": "short string",
+      "description": "Auto-generated field for Reviewer",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Due Date",
+      "data_type": "currency",
+      "description": "Auto-generated field for Due Date",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Due Date 2",
+      "data_type": "short string",
+      "description": "Auto-generated field for Due Date 2",
+      "context": "",
+      "value": "",
+      "options": null,
+      "columns": null
+    },
+    {
+      "field_name": "Total Amount 2",
+      "data_type": "checkbox",
+      "description": "Auto-generated field for Total Amount 2",
+      "context": "",
+      "value": "",
+      "options": [
+        "Low",
+        "Low",
+        "No",
+        "Medium"
+      ],
+      "columns": null
+    }
+  ]
+}

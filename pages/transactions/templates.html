@@ -1,0 +1,26 @@
+<!-- Templates Page -->
+<div class="tab-content" id="templates">
+  <div class="container">
+    <!-- Title -->
+    <section class="title-section text-center" style="margin-bottom: 2rem;">
+      <h1 class="main-title"><span class="neon-first-word">Templates</span></h1>
+      <p class="subtitle">Manage and configure your document templates</p>
+    </section>
+
+    <!-- File Upload (component reuse) -->
+    <div id="templatesUpload" style="margin-bottom: 1.5rem;"></div>
+
+    <!-- Templates Grid -->
+    <section class="templates-list" style="margin-top:2rem;">
+      <div class="glass">
+        <div style="padding: 1.5rem;">
+          <h3 style="margin-bottom: 1.25rem; color: rgba(255,255,255,0.9);">Available Templates</h3>
+          <div class="templates-grid" id="templatesGrid"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- Modal Host (loaded via HTML include) -->
+<div id="templateModalHost"></div> 
